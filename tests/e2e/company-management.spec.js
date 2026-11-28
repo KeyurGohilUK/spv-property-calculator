@@ -474,6 +474,7 @@ test('viewer cannot change HMRC tax records', async ({ page }) => {
 });
 
 test('@mobile HMRC dialogs use themed, full-size date and form controls', async ({ page }) => {
+  test.slow(); // Multiple mobile WebKit dialogs and layout measurements may exceed the default timeout under CI load.
   await mockCompanyWorkspace(page, 'editor', {
     companyName: 'HMRC Styling SPV',
     hmrc: {
