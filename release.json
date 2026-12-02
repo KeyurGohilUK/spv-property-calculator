@@ -1,6 +1,6 @@
 {
-  "version": "1.63.1",
+  "version": "1.63.2",
   "notes": [
-    "Keep the shared loading indicator visible for at least one second and remove its border."
+    "Remove the one-second minimum duration from the shared loading indicator so it closes when operations finish."
   ]
 }
